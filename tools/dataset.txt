@@ -1,0 +1,4 @@
+# 在这里填写若干图片路径 (用于量化校准)
+# 例如:
+# ./samples/demo1.jpg
+# ./samples/demo2.jpg
